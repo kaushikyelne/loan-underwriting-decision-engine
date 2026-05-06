@@ -11,6 +11,7 @@ import java.util.UUID;
 public record ApplicationResponse(
         UUID applicationId,
         ApplicationStatus status,
+        @JsonInclude(JsonInclude.Include.ALWAYS)
         RiskBand riskBand,
         OfferDto offer,
         List<String> rejectionReasons
